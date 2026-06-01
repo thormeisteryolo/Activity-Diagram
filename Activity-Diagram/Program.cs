@@ -236,7 +236,7 @@ namespace Activity_Diagram
             int count = 0;
             foreach (char c in sentence)
             {
-                if ("aeiou".Contains(c))
+                if ("aeiouåäö".Contains(c))
                 {
                     count++;
                 }
